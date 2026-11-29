@@ -1,13 +1,13 @@
 {
-    "version": "0.6.0-alpha.6",
+    "version": "0.7.0-beta.1",
     "description": "Static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows",
     "homepage": "https://github.com/Revivedx/SavageWindRecomp",
     "license": "MIT",
     "notes": "Follow setup instructions in the game or config app. Game files (v1.9.0) dumped from your own Nintendo Switch are required.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Revivedx/SavageWindRecomp/releases/download/v0.6.0-alpha.6/SavageWind-0.6.0-alpha.6-windows.zip",
-            "hash": "9bfc05217ed7e69001e02dee7ae9a6070a23b68cfbf946f23727f0767d4c28f8",
+            "url": "https://github.com/Revivedx/SavageWindRecomp/releases/download/v0.7.0-beta.1/SavageWind-0.7.0-beta.1-windows.zip",
+            "hash": "21139c495519c46dabeada5a49857f6f782423db32bb83dfd2e2a5658dba1a88",
             "extract_dir": "Savage Wind"
         }
     },
