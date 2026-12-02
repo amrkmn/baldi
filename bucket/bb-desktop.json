@@ -1,12 +1,12 @@
 {
-    "version": "0.50.1",
+    "version": "0.51.0",
     "description": "The agent IDE that builds itself",
     "homepage": "https://getbb.app",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/get-bb/bb/releases/download/desktop-v0.50.1/bb-0.50.1-x64.exe#/dl.7z",
-            "hash": "9165806819498f565956a8b99854adcd2a240b0a200c0b25f3072ab05ef4a075"
+            "url": "https://github.com/get-bb/bb/releases/download/desktop-v0.51.0/bb-0.51.0-x64.exe#/dl.7z",
+            "hash": "6afe2090b6a0a1016a8a52af01e028b9da7ec77a0e1e9f86dc6b8f48151c8f44"
         }
     },
     "pre_install": [
