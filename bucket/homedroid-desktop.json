@@ -1,0 +1,31 @@
+{
+    "version": "0.9.8.1-beta",
+    "description": "Companion desktop app for Homedroid (webcam and MacroPads)",
+    "homepage": "https://sudiptacmd.github.io/homedroid/",
+    "license": "GPL-3.0-only",
+    "notes": "To use the Windows 11 virtual camera, run once from an elevated prompt: homedroid-desktop.exe install-camera",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/sudiptacmd/homedroid/releases/download/v0.9.8.1-beta/homedroid-desktop-v0.9.8.1-beta-windows-x86_64.zip",
+            "hash": "e372d125de5246d679437887fccf9dccb2a9654b8f60151d9324732cf9092239"
+        }
+    },
+    "bin": "homedroid-desktop.exe",
+    "shortcuts": [
+        [
+            "homedroid-desktop.exe",
+            "Homedroid Desktop"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/sudiptacmd/homedroid",
+        "regex": "tag/v([\\d.]+(?:-[\\w.]+)?)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/sudiptacmd/homedroid/releases/download/v$version/homedroid-desktop-v$version-windows-x86_64.zip"
+            }
+        }
+    }
+}
