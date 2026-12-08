@@ -1,10 +1,10 @@
 {
-    "version": "0.73.0-preview.2",
+    "version": "0.74.0-preview.0",
     "description": "An open-source AI agent that brings the power of Gemini directly into your terminal (Preview)",
     "homepage": "https://google-gemini.github.io/gemini-cli/",
     "license": "Apache-2.0",
-    "url": "https://registry.npmjs.org/@google/gemini-cli/-/gemini-cli-0.73.0-preview.2.tgz",
-    "hash": "sha512:025dd7fa6dd6bdc5af07a9f2ee8983f165a9cc8736d4aa3f3a61fa3138bcd1e1cbc7c162a5940e5a4cefde9d1daba70e0b3906f5eeb6cf65bb4df4a7f59913b0",
+    "url": "https://registry.npmjs.org/@google/gemini-cli/-/gemini-cli-0.74.0-preview.0.tgz",
+    "hash": "sha512:31e9ecfe2d54dfe98dc9172a87f3a5167b64fb2c9ad117addb2f7344342d0e8a4465fa6fbdde6b4baafd915440a6527b837fd94468dcc6858cd788c6461d62ea",
     "extract_dir": "package",
     "depends": "main/nodejs",
     "bin": [
