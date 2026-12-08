@@ -1,13 +1,13 @@
 {
-    "version": "0.13.0",
+    "version": "0.14.0",
     "description": "Official CLI for Avrea",
     "homepage": "https://github.com/avrea-com/cli",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/avrea-com/cli/releases/download/v0.13.0/avr_0.13.0_windows_amd64.zip",
-            "hash": "7436063ca4a339010b6771ef5cf963b3637a9c59a31e5bbbb39c19bc78cd7edb",
-            "extract_dir": "avr_0.13.0_windows_amd64"
+            "url": "https://github.com/avrea-com/cli/releases/download/v0.14.0/avr_0.14.0_windows_amd64.zip",
+            "hash": "20991fc4774ee4037fd101961e4f6653074fc5a0b7389072e5bd0f23521072b3",
+            "extract_dir": "avr_0.14.0_windows_amd64"
         }
     },
     "bin": "avr.exe",
