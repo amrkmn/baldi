@@ -1,16 +1,16 @@
 {
-    "version": "0.173.0",
+    "version": "0.177.1",
     "description": "OpenAI's Codex AI coding assistant",
     "homepage": "https://github.com/openai/codex",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.173.0/codex-package-x86_64-pc-windows-msvc.tar.zst",
-            "hash": "8f26052c4bd12f052ea444fb024ebcfacb7f17f9ae1e66ca40c7c9402b03ba6c"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.1/codex-package-x86_64-pc-windows-msvc.tar.zst",
+            "hash": "102c94cbbcc3b070286bb9b78c3cdcfbb9450bcaf60ca0a89900aefee1aac6c0"
         },
         "arm64": {
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.173.0/codex-package-aarch64-pc-windows-msvc.tar.zst",
-            "hash": "0309be9bc8366b14daca49c55f9842f32172ba7f5d5d6915bc2d394d3f7f5627"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.1/codex-package-aarch64-pc-windows-msvc.tar.zst",
+            "hash": "92737123408a3eec5925d95cb35efdfa9efaeeb8e5f75e81663d774753e22666"
         }
     },
     "bin": [
@@ -21,7 +21,7 @@
     ],
     "checkver": {
         "github": "https://github.com/openai/codex",
-        "regex": "tag/rust-v([\\d.]+)"
+        "regex": "rust-v([\\d.]+)"
     },
     "autoupdate": {
         "architecture": {
