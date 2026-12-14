@@ -1,10 +1,10 @@
 {
-    "version": "0.75.0-nightly.20261213.g2ecf9dce4",
+    "version": "0.75.0-nightly.20261214.g1ae374fd5",
     "description": "An open-source AI agent that brings the power of Gemini directly into your terminal (Nightly)",
     "homepage": "https://google-gemini.github.io/gemini-cli/",
     "license": "Apache-2.0",
-    "url": "https://registry.npmjs.org/@google/gemini-cli/-/gemini-cli-0.75.0-nightly.20261213.g2ecf9dce4.tgz",
-    "hash": "sha512:c90cfc32d2a1b654065b2864ee75386cda92f8544b9d97b754df58afde921ae5216dda8264dda8d00aa926dac8ba58847c59527ddaa6cc063f4c21dc214a1d9b",
+    "url": "https://registry.npmjs.org/@google/gemini-cli/-/gemini-cli-0.75.0-nightly.20261214.g1ae374fd5.tgz",
+    "hash": "sha512:393a8865bc306b0e0865777ac00447d971a83d32e6abcaf8d350b9d7cd86480cef409662193ec35f91e4d90399cf89c66ddb202d5fd271b95fae484b8f52ed83",
     "extract_dir": "package",
     "depends": "main/nodejs",
     "bin": [
