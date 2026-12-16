@@ -1,20 +1,20 @@
 {
-    "version": "0.4.6",
+    "version": "0.4.7",
     "description": "A Go implementation of Scoop",
     "homepage": "https://github.com/amrkmn/scg",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/amrkmn/scg/releases/download/v0.4.6/scg-amd64.exe#/scg.exe",
-            "hash": "9f30a61feec434d21df91d4197932dc40004c4167c38db1d4cace169f3088aba"
+            "url": "https://github.com/amrkmn/scg/releases/download/v0.4.7/scg-amd64.exe#/scg.exe",
+            "hash": "df5b174a73f4a354e1d5abb00e97fc364afba75ccb6471f1c60250f893dd3b7b"
         },
         "32bit": {
-            "url": "https://github.com/amrkmn/scg/releases/download/v0.4.6/scg-386.exe#/scg.exe",
-            "hash": "46b046ea0b8dbdee38e0fa7c76a558af748186c801c70ad464568919789a6b2b"
+            "url": "https://github.com/amrkmn/scg/releases/download/v0.4.7/scg-386.exe#/scg.exe",
+            "hash": "80e9330971e3132a3c3b2f8f41fd321333110357f6738ecdafd97410144f8aa1"
         },
         "arm64": {
-            "url": "https://github.com/amrkmn/scg/releases/download/v0.4.6/scg-arm64.exe#/scg.exe",
-            "hash": "72e9c62e74753c6a8038f3c6abfc13ac3a9bd1b837a2804ef1aed459a64459ef"
+            "url": "https://github.com/amrkmn/scg/releases/download/v0.4.7/scg-arm64.exe#/scg.exe",
+            "hash": "58d1dbc8b2071b9c3c782e34aa2ddfa647a6c49709e1ff2cc7ec7389b71e5895"
         }
     },
     "bin": "scg.exe",
