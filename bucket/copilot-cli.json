@@ -16,6 +16,9 @@
             "hash": "0190e44c74fa3db35f86763f9436124322e224d2326e00b07fece6b0b43fb579"
         }
     },
+    "env_set": {
+        "COPILOT_AUTO_UPDATE": "false"
+    },
     "bin": "copilot.exe",
     "checkver": {
         "github": "https://github.com/github/copilot-cli"
