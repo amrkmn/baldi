@@ -8,7 +8,7 @@
         "64bit": {
             "url": "https://github.com/amrkmn/nsp-unpacker/releases/download/v0.0.1/nsp-unpacker-v0.0.1-windows-x86_64.zip",
             "hash": "32588d9a67fb0668fabb7dbcf42226e5bb59a28b5b9f10911e7815dc14e467de",
-            "extract_dir": "nsp-unpacker-v0.0.1-windows_x86_64"
+            "extract_dir": "nsp-unpacker-v0.0.1-windows-x86_64"
         }
     },
     "pre_install": "if (!(Test-Path \"$persist_dir\\config.json\")) { Set-Content \"$dir\\config.json\" \"{}\" -Encoding utf8 -NoNewline }",
@@ -25,7 +25,7 @@
         "architecture": {
             "64bit": {
                 "url": "https://github.com/amrkmn/nsp-unpacker/releases/download/v$version/nsp-unpacker-v$version-windows-x86_64.zip",
-                "extract_dir": "nsp-unpacker-v$version-windows_x86_64"
+                "extract_dir": "nsp-unpacker-v$version-windows-x86_64"
             }
         },
         "hash": {
