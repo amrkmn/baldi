@@ -1,12 +1,12 @@
 {
-    "version": "3.8.2",
+    "version": "3.8.3",
     "description": "Self-hosted sonic analysis to rediscover songs and generate intelligent playlists for Navidrome, Jellyfin, LMS, Lyrion, Emby and Plex",
     "homepage": "https://github.com/NeptuneHub/AudioMuse-AI",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/NeptuneHub/AudioMuse-AI/releases/download/v3.8.2/AudioMuse-AI-amd64-windows.zip",
-            "hash": "ef866f1eb0d2e1f6e9f3833d954ec01cab834c218fdfd3356119b010698fb9e0",
+            "url": "https://github.com/NeptuneHub/AudioMuse-AI/releases/download/v3.8.3/AudioMuse-AI-amd64-windows.zip",
+            "hash": "a8634648e6d915035c6c76ed5d6dc028e584829225fabd1805b369d922ad30ac",
             "extract_dir": "AudioMuse-AI"
         }
     },
