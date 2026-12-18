@@ -1,5 +1,5 @@
 {
-    "version": "2026.12.14.235317",
+    "version": "2026.12.17.232519",
     "description": "yt-dlp master builds",
     "homepage": "https://github.com/yt-dlp/yt-dlp-master-builds",
     "license": "Unlicense",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/2026.12.14.235317/yt-dlp.exe",
-            "hash": "dbdfe1f6a463025f9a856421be3db0c9a32de33f6193b89093f6c8b3bc200e65"
+            "url": "https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/2026.12.17.232519/yt-dlp.exe",
+            "hash": "87c31c79a44f8f6f90d78d05ea67fa337c5a572710aff02486bc02c2088e0cc8"
         },
         "32bit": {
-            "url": "https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/2026.12.14.235317/yt-dlp_x86.exe#/yt-dlp.exe",
-            "hash": "c12713f07ded8a0b1b30363b1adc2659dccc9e574a06c22d5e806ecc0e8378a1"
+            "url": "https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/2026.12.17.232519/yt-dlp_x86.exe#/yt-dlp.exe",
+            "hash": "4dda819ed5556a6cb5bf1148b57ae82baec3eb08b0fb7063eaf84d79d06d7c6b"
         }
     },
     "bin": "yt-dlp.exe",
