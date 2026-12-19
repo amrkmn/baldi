@@ -1,10 +1,10 @@
 {
-    "version": "0.30.2-nightly.20261215.5091f3fd",
+    "version": "0.30.6-nightly.20261219.ae885622",
     "description": "Qwen Code is a coding agent that lives in digital world",
     "homepage": "https://github.com/QwenLM/qwen-code",
     "license": "Apache-2.0",
-    "url": "https://registry.npmjs.org/@qwen-code/qwen-code/-/qwen-code-0.30.2-nightly.20261215.5091f3fd.tgz",
-    "hash": "sha512:0dd00d5ee45ca6e7893470f519370d6d445cdd3fb99b9a0276c90b92dfc027562ae0be7f08c97de03389ce716c3da53ad642eb3a14c561679362f74970707c28",
+    "url": "https://registry.npmjs.org/@qwen-code/qwen-code/-/qwen-code-0.30.6-nightly.20261219.ae885622.tgz",
+    "hash": "sha512:72a7375ae0601388032f448776ca20cbb4e9f61b1c2e90f441b56dc17785264a168ede13517a8df1bee8ef7fbb6958dcf0c57173623165a1d213034af019768e",
     "extract_dir": "package",
     "depends": "main/nodejs",
     "bin": [
