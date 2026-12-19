@@ -1,14 +1,14 @@
 {
-    "version": "0.0.3",
+    "version": "0.0.4",
     "description": "Desktop GUI for unpacking NSP files into RomFS and ExeFS using NSTool",
     "homepage": "https://github.com/amrkmn/nsp-unpacker",
     "license": "MIT",
     "depends": "amrkmn/nstool",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/amrkmn/nsp-unpacker/releases/download/v0.0.3/nsp-unpacker-v0.0.3-windows-x86_64.zip",
-            "hash": "817efb18b37553d5e405f6e10047fc775cde7d70ec2433acb319ab4ac5246162",
-            "extract_dir": "nsp-unpacker-v0.0.3-windows-x86_64"
+            "url": "https://github.com/amrkmn/nsp-unpacker/releases/download/v0.0.4/nsp-unpacker-v0.0.4-windows-x86_64.zip",
+            "hash": "cdb22e18f41a21442882e685727f3fb4cbceda6b9ecbec1aa33d5c6b92957a97",
+            "extract_dir": "nsp-unpacker-v0.0.4-windows-x86_64"
         }
     },
     "pre_install": "if (!(Test-Path \"$persist_dir\\config.json\")) { Set-Content \"$dir\\config.json\" \"{}\" -Encoding utf8 -NoNewline }",
