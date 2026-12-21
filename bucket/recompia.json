@@ -1,13 +1,13 @@
 {
-    "version": "0.25.9",
+    "version": "0.25.10",
     "description": "Cozy life-simulation and sandbox builder with fantastical creatures, recompiled to run natively",
     "homepage": "https://www.recompia.com",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Dittobyte/Recompia/releases/download/v0.25.9/Recompia-0.25.9-windows-x64.zip",
-            "hash": "c8b2789116c2f3a0c369d6242c27ccf262da06a100d164c6542ffa03dddb57f2",
-            "extract_dir": "Recompia-0.25.9"
+            "url": "https://github.com/Dittobyte/Recompia/releases/download/v0.25.10/Recompia-0.25.10-windows-x64.zip",
+            "hash": "d457abeb1e99fe8f6d789c1ae9bb283f72f42a6e471bfd7022f755289fa34c45",
+            "extract_dir": "Recompia-0.25.10"
         }
     },
     "pre_install": [
