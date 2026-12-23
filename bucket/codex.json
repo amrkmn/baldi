@@ -1,16 +1,16 @@
 {
-    "version": "0.179.0",
+    "version": "0.180.0",
     "description": "OpenAI's Codex AI coding assistant",
     "homepage": "https://github.com/openai/codex",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-package-x86_64-pc-windows-msvc.tar.zst",
-            "hash": "cf3779abdf0b4935335829eeaed2d478b3b24036d9c65d4d7c87c4315745261c"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-x86_64-pc-windows-msvc.tar.zst",
+            "hash": "7a114fff005259e0e23181cd03965c6287ebce5ec77d8bce9b410e2a48542076"
         },
         "arm64": {
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-package-aarch64-pc-windows-msvc.tar.zst",
-            "hash": "28b1ac1e337054300e79b327e1d9b8c5b24ce6c223d6dfc7dc6eaddcb00316e2"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-aarch64-pc-windows-msvc.tar.zst",
+            "hash": "3d417094e178c13a33881f8f80abd82d23e1c63d7b344675f6b7b1f842018c8f"
         }
     },
     "bin": [
