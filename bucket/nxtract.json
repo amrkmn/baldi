@@ -1,13 +1,13 @@
 {
-    "version": "0.1.1",
+    "version": "0.2.1",
     "description": "Desktop GUI for unpacking Nintendo Switch NSP and NUP files into RomFS and ExeFS",
     "homepage": "https://github.com/amrkmn/nxtract",
     "license": "MIT",
     "depends": "amrkmn/nstool",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/amrkmn/nxtract/releases/download/v0.1.1/nxtract-windows-x86_64.zip",
-            "hash": "61ff26b8bd99c33c29873accecbd7bf338b9da4431ae32a00485a039e2d0d334",
+            "url": "https://github.com/amrkmn/nxtract/releases/download/v0.2.1/nxtract-windows-x86_64.zip",
+            "hash": "89447fb4128e8b7104ae8761ad58c2cc745de7bbda74dfedf63928c4918bea13",
             "extract_dir": "nxtract"
         }
     },
