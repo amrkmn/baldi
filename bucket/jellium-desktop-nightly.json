@@ -1,16 +1,16 @@
 {
-    "version": "1327",
+    "version": "1338",
     "description": "Jellium Desktop (nightly.link)",
     "homepage": "https://github.com/andrewrabert/jellium-desktop",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/andrewrabert/jellium-desktop/actions/artifacts/18112804785.zip",
-            "hash": "790c631e732db5170cc26011210e63bafd29a6ae85e4bb8e7ddc14731c21b028"
+            "url": "https://nightly.link/andrewrabert/jellium-desktop/actions/artifacts/18173606457.zip",
+            "hash": "47b9ee8f8bf7e0b2872b60b31e10d1ececa256a87f8730bbd833212bee780035"
         },
         "arm64": {
-            "url": "https://nightly.link/andrewrabert/jellium-desktop/actions/artifacts/18112138636.zip",
-            "hash": "ed2582b4d1708820d82b2196b5e9517c0ebf67873d751a038572221da4c56ad3"
+            "url": "https://nightly.link/andrewrabert/jellium-desktop/actions/artifacts/18172208377.zip",
+            "hash": "de6dfe0a796ca9c58329caf6b46c1873facb576aa9fbc8433ac4e7abb27e9972"
         }
     },
     "pre_install": [

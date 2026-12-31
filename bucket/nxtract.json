@@ -1,21 +1,20 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "description": "Desktop GUI and CLI for unpacking Nintendo Switch packages into RomFS and ExeFS",
     "homepage": "https://github.com/amrkmn/nxtract",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/amrkmn/nxtract/releases/download/v0.2.0/nxtract-windows-x86_64.zip",
-            "hash": "84e6453f36afbedb52b46084aaa67e4836a7f24ffd58c1c5c7fa48fd5f164f5c",
-            "extract_dir": "nxtract"
+            "url": "https://github.com/amrkmn/nxtract/releases/download/v0.3.0/nxtract-windows-x86_64.zip",
+            "hash": "428313b481c0f88389efe695ea901041e3b232f7dd0d9383f4b07c4eda85e0d1"
         },
         "arm64": {
-            "url": "https://github.com/amrkmn/nxtract/releases/download/v0.2.0/nxtract-windows-aarch64.zip",
-            "hash": "43c6f8e5a7fe50b9d58a9f5d23dda3607359f36980df4a534d2d205b92db9ab3",
-            "extract_dir": "nxtract"
+            "url": "https://github.com/amrkmn/nxtract/releases/download/v0.3.0/nxtract-windows-aarch64.zip",
+            "hash": "fcd3405aad4c8602741967b7146c75fe153ced7299c3e6f807b93fbfc2228ace"
         }
     },
-    "pre_install": "if (!(Test-Path \"$persist_dir\\config.json\")) { Set-Content \"$dir\\config.json\" \"{}\" -Encoding utf8 -NoNewline }",
+    "extract_dir": "nxtract",
+    "pre_install": "if (!(Test-Path \"$persist_dir\\config.json\")) { [IO.File]::WriteAllText(\"$dir\\config.json\", '{}') }",
     "bin": [
         "nxtract.exe",
         "nxtract-cli.exe"

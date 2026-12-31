@@ -1,13 +1,13 @@
 {
-    "version": "1.46.2",
+    "version": "1.46.5",
     "description": "Portable, lightweight, self-contained virtual machine",
     "homepage": "https://smolmachines.com/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/smol-machines/smolvm/releases/download/v1.46.2/smolvm-1.46.2-windows-x86_64.zip",
-            "hash": "c9bf2814dfd9d45befe58ade3e0d0001be8036784677af3cc9f0958e2c4105d1",
-            "extract_dir": "smolvm-1.46.2-windows-x86_64"
+            "url": "https://github.com/smol-machines/smolvm/releases/download/v1.46.5/smolvm-1.46.5-windows-x86_64.zip",
+            "hash": "eb50b221782ce68597582ad12fee8e2ee6145309617668e507113974bad6e185",
+            "extract_dir": "smolvm-1.46.5-windows-x86_64"
         }
     },
     "bin": "smolvm.exe",
